@@ -15,7 +15,7 @@ I’m an Android (Kotlin/Java) and Flutter (Dart/Kotlin/Swift) engineer currentl
 - Apple iPad Pro 11" 2018 (WiFi, 64Gb) + Apple Pencil 2 + Apple Keyboard Folio
 - Google Pixelbook 2017 (2-core i7, 16Gb RAM, 512Gb SSD)
 - Google Pixel 7 Pro (Obsidian, 128Gb)
-- Googge Pixel 6 (Sorta Seafoam, 128Gb)
+- Google Pixel 6 (Sorta Seafoam, 128Gb)
 - Google Pixel Buds Pro (Charcoal)
 - Google Pixel Buds Pro 2 (Hazel)
 - CMF Buds Pro 2 (Orange)
